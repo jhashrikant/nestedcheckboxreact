@@ -24,9 +24,6 @@ function App() {
   const handlecheckboxClick = (e, jsonObjdata) => {
     const isChecked = e.target.checked
     if (isChecked === false) {
-      console.log(jsonObjdata?.id, 'motyaa')
-      console.log(checked)
-      console.log(jsonObjdata.id)
       const Ids = collectDescendantIds(jsonObjdata)
       setchecked((prev) => {
         return prev.filter((id) => !Ids.includes(id))
